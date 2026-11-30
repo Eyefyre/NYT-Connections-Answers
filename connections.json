@@ -58050,5 +58050,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1263,
+        "date": "2026-11-30",
+        "answers": [
+            {
+                "level": -1,
+                "group": "SELL",
+                "members": [
+                    "HAWK",
+                    "MOVE",
+                    "PEDDLE",
+                    "VEND"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "NEWSPAPER SECTIONS",
+                "members": [
+                    "CITY",
+                    "OPINION",
+                    "SPORTS",
+                    "STYLE"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "THEY HAVE EYE MASKS",
+                "members": [
+                    "BANDIT",
+                    "RACCOON",
+                    "ROBIN",
+                    "ZORRO"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "___ DIVE",
+                "members": [
+                    "DUMPSTER",
+                    "SCUBA",
+                    "STAGE",
+                    "SWAN"
+                ]
+            }
+        ]
     }
 ]
