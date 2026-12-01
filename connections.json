@@ -58096,5 +58096,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1264,
+        "date": "2026-12-01",
+        "answers": [
+            {
+                "level": -1,
+                "group": "HOME ELECTRONICS",
+                "members": [
+                    "DVR",
+                    "PC",
+                    "TABLET",
+                    "TV"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "ROUND FLAT THINGS WITH A HOLE IN THE MIDDLE",
+                "members": [
+                    "CD",
+                    "LP",
+                    "SEQUIN",
+                    "WASHER"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "LETTERS THAT SOUND LIKE A WORD",
+                "members": [
+                    "NME",
+                    "NV",
+                    "QT",
+                    "XL"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "WORDS BEFORE \"TOWN\" IN U.S. GEOGRAPHIC NICKNAMES",
+                "members": [
+                    "BEAN",
+                    "CHI",
+                    "MO",
+                    "TINSEL"
+                ]
+            }
+        ]
     }
 ]
