@@ -58142,5 +58142,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1265,
+        "date": "2026-12-02",
+        "answers": [
+            {
+                "level": -1,
+                "group": "FROM THE TOP",
+                "members": [
+                    "AGAIN",
+                    "ANEW",
+                    "ONCE MORE",
+                    "OVER"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "THINGS SEEN IN A YARD",
+                "members": [
+                    "BIRDBATH",
+                    "HAMMOCK",
+                    "HOSE",
+                    "SHED"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "BALLOONING EQUIPMENT",
+                "members": [
+                    "BALLOON",
+                    "BASKET",
+                    "BURNER",
+                    "SANDBAGS"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "STARTING WITH PIECES OF LAND",
+                "members": [
+                    "LOTION",
+                    "PARCELLS",
+                    "PLOTZ",
+                    "TRACTOR"
+                ]
+            }
+        ]
     }
 ]
