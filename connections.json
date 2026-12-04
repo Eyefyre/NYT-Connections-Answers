@@ -58188,5 +58188,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1266,
+        "date": "2026-12-04",
+        "answers": [
+            {
+                "level": -1,
+                "group": "STINKY",
+                "members": [
+                    "FOUL",
+                    "FUNKY",
+                    "RANK",
+                    "RIPE"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "MOVIE LISTING INFO",
+                "members": [
+                    "CAST",
+                    "RATING",
+                    "RUNTIME",
+                    "SYNOPSIS"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "TAXONOMIC RANKS",
+                "members": [
+                    "CLASS",
+                    "FAMILY",
+                    "KINGDOM",
+                    "ORDER"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "HOMOPHONES OF SLANG FOR TOILET",
+                "members": [
+                    "CANNES",
+                    "JAWN",
+                    "LIEU",
+                    "THROWN"
+                ]
+            }
+        ]
     }
 ]
