@@ -58234,5 +58234,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1267,
+        "date": "2026-12-05",
+        "answers": [
+            {
+                "level": -1,
+                "group": "ADD PROTECTIVE MATERIAL TO",
+                "members": [
+                    "CUSHION",
+                    "INSULATE",
+                    "LINE",
+                    "PAD"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "WAYS TO BRUSQUELY ADDRESS A STRANGER",
+                "members": [
+                    "BUB",
+                    "BUSTER",
+                    "JACK",
+                    "MAC"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "SPACESHIP FEATURES",
+                "members": [
+                    "AIRLOCK",
+                    "COCKPIT",
+                    "POD",
+                    "THRUSTER"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "WHAT \"MOBILE\" MIGHT REFER TO",
+                "members": [
+                    "ALABAMA CITY",
+                    "CALDER SCULPTURE",
+                    "PHONE",
+                    "PORTABLE"
+                ]
+            }
+        ]
     }
 ]
