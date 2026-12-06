@@ -58280,5 +58280,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1268,
+        "date": "2026-12-06",
+        "answers": [
+            {
+                "level": -1,
+                "group": "WRITTEN MESSAGE",
+                "members": [
+                    "COMMUNICATION",
+                    "DISPATCH",
+                    "LETTER",
+                    "MISSIVE"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "IDENTIFYING TRAIT",
+                "members": [
+                    "CALLING CARD",
+                    "HALLMARK",
+                    "SIGNATURE",
+                    "STAMP"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "PLACES TO GET THE TEA",
+                "members": [
+                    "GRAPEVINE",
+                    "TABLOID",
+                    "TEAPOT",
+                    "WATER COOLER"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "STREET ___",
+                "members": [
+                    "ADDRESS",
+                    "FIGHTER",
+                    "LEGAL",
+                    "SMARTS"
+                ]
+            }
+        ]
     }
 ]
