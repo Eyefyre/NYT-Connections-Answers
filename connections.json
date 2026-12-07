@@ -58326,5 +58326,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1269,
+        "date": "2026-12-07",
+        "answers": [
+            {
+                "level": -1,
+                "group": "RIFFLE (THROUGH)",
+                "members": [
+                    "FLIP",
+                    "LEAF",
+                    "SKIM",
+                    "THUMB"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "PARTS OF A MUSHROOM",
+                "members": [
+                    "CAP",
+                    "GILLS",
+                    "SPORES",
+                    "STEM"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "___ LIGHT",
+                "members": [
+                    "BUD",
+                    "PILOT",
+                    "TRAFFIC",
+                    "UV"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "BIG CATS MINUS FIRST LETTER",
+                "members": [
+                    "ANTHER",
+                    "IGER",
+                    "ION",
+                    "UMA"
+                ]
+            }
+        ]
     }
 ]
