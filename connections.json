@@ -58372,5 +58372,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1270,
+        "date": "2026-12-08",
+        "answers": [
+            {
+                "level": -1,
+                "group": "EXTEND WITH EFFORT",
+                "members": [
+                    "CRANE",
+                    "REACH",
+                    "STRAIN",
+                    "STRETCH"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "THINGS WITH NUMBERED BUTTONS",
+                "members": [
+                    "ATM",
+                    "CALCULATOR",
+                    "ELEVATOR",
+                    "TELEPHONE"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "COFFEE-MAKING VERBS",
+                "members": [
+                    "BREW",
+                    "GRIND",
+                    "MEASURE",
+                    "POUR"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "STARTING WITH TABLEWARE",
+                "members": [
+                    "CUPID",
+                    "FORKLIFT",
+                    "PLATEAU",
+                    "SPOONERISM"
+                ]
+            }
+        ]
     }
 ]
