@@ -58418,5 +58418,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1271,
+        "date": "2026-12-09",
+        "answers": [
+            {
+                "level": -1,
+                "group": "GLIMPSE",
+                "members": [
+                    "GANDER",
+                    "GLANCE",
+                    "LOOK",
+                    "PEEP"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "SCUBA GEAR",
+                "members": [
+                    "FINS",
+                    "MASK",
+                    "REGULATOR",
+                    "TANK"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "ZODIAC SYMBOLS",
+                "members": [
+                    "BULL",
+                    "LION",
+                    "RAM",
+                    "SCALES"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "SILLY ___",
+                "members": [
+                    "BILLY",
+                    "GOOSE",
+                    "PUTTY",
+                    "STRING"
+                ]
+            }
+        ]
     }
 ]
