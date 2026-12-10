@@ -58464,5 +58464,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1272,
+        "date": "2026-12-10",
+        "answers": [
+            {
+                "level": -1,
+                "group": "EXPRESSIONS OF AGREEMENT",
+                "members": [
+                    "INDEED",
+                    "NO DOUBT",
+                    "SURE",
+                    "TOTALLY"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "RECTANGULAR BLOCKS",
+                "members": [
+                    "BRICK",
+                    "MEATLOAF",
+                    "SHOEBOX",
+                    "TOASTER"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "BANDS WITH UNHEALTHY-SOUNDING NAMES",
+                "members": [
+                    "GARBAGE",
+                    "GERMS",
+                    "POISON",
+                    "RANCID"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "ENDING IN FRUITS",
+                "members": [
+                    "DISAPPEAR",
+                    "MINIFIG",
+                    "PEPLUM",
+                    "SUBLIME"
+                ]
+            }
+        ]
     }
 ]
