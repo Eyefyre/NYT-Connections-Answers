@@ -58510,5 +58510,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1273,
+        "date": "2026-12-11",
+        "answers": [
+            {
+                "level": -1,
+                "group": "NOBLE TITLES",
+                "members": [
+                    "COUNT",
+                    "DUKE",
+                    "EARL",
+                    "LORD"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "WORDS USED TO DESCRIBE MUSICAL NOTE LENGTHS",
+                "members": [
+                    "DOTTED",
+                    "EIGHTH",
+                    "HALF",
+                    "WHOLE"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "CONSPICUOUS",
+                "members": [
+                    "GROSS",
+                    "MARKED",
+                    "OBVIOUS",
+                    "PATENT"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "SYNONYMS FOR \"CAREFULLY,\" MINUS \"LY\"",
+                "members": [
+                    "CAUTIOUS",
+                    "DELICATE",
+                    "GENT",
+                    "GINGER"
+                ]
+            }
+        ]
     }
 ]
