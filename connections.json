@@ -58556,5 +58556,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1274,
+        "date": "2026-12-12",
+        "answers": [
+            {
+                "level": -1,
+                "group": "PERSONAL WELL-BEING",
+                "members": [
+                    "BENEFIT",
+                    "GOOD",
+                    "INTEREST",
+                    "SAKE"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "VIDEO GAME PROTAGONISTS, DESCRIPTIVELY",
+                "members": [
+                    "GORILLA",
+                    "HEDGEHOG",
+                    "PLUMBER",
+                    "TOMB RAIDER"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "LEFT, IN DIFFERENT CONTEXTS",
+                "members": [
+                    "LEFT",
+                    "PORT",
+                    "SINISTER",
+                    "WEST"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "ENDING IN PARTS OF THE FACE",
+                "members": [
+                    "DIAGNOSE",
+                    "HIGHBROW",
+                    "URCHIN",
+                    "VERMOUTH"
+                ]
+            }
+        ]
     }
 ]
