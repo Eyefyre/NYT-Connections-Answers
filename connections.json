@@ -58602,5 +58602,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1275,
+        "date": "2026-12-13",
+        "answers": [
+            {
+                "level": -1,
+                "group": "\"BYE!\"",
+                "members": [
+                    "CHEERIO",
+                    "LATER",
+                    "PEACE",
+                    "TOODLES"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "FACADE",
+                "members": [
+                    "COVER",
+                    "DISGUISE",
+                    "FRONT",
+                    "SCREEN"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "THINGS WITH FOAMY TOPS",
+                "members": [
+                    "BEER",
+                    "BUBBLE BATH",
+                    "CAPPUCCINO",
+                    "WHITECAP"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "KINDS OF GOGGLES",
+                "members": [
+                    "NIGHT VISION",
+                    "SAFETY",
+                    "SKI",
+                    "SWIMMING"
+                ]
+            }
+        ]
     }
 ]
