@@ -58648,5 +58648,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1276,
+        "date": "2026-12-14",
+        "answers": [
+            {
+                "level": -1,
+                "group": "KITCHEN GADGETS",
+                "members": [
+                    "MANDOLINE",
+                    "PARER",
+                    "PESTLE",
+                    "SIEVE"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "OLD-TIMEY EXPRESSIONS OF DISMISSAL",
+                "members": [
+                    "BAH",
+                    "HARRUMPH",
+                    "POOH",
+                    "PSHAW"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "THINGS BURNED FOR SCENT",
+                "members": [
+                    "MYRRH",
+                    "PALO SANTO",
+                    "SAGE",
+                    "SANDALWOOD"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "STARTING WITH SYNONYMS FOR FORTHRIGHT",
+                "members": [
+                    "CANDIDE",
+                    "DIRECTORY",
+                    "FRANKINCENSE",
+                    "PLAINTIFF"
+                ]
+            }
+        ]
     }
 ]
