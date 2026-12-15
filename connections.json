@@ -58694,5 +58694,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1277,
+        "date": "2026-12-15",
+        "answers": [
+            {
+                "level": -1,
+                "group": "ASPECTS OF MUSICAL TIMING",
+                "members": [
+                    "BEAT",
+                    "METER",
+                    "RHYTHM",
+                    "TEMPO"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "THINGS MADE WITH WIRE",
+                "members": [
+                    "BIRDCAGE",
+                    "BRACES",
+                    "SLINKY",
+                    "WHISK"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "SLANG FOR CAR",
+                "members": [
+                    "AUTO",
+                    "RIDE",
+                    "WHEELS",
+                    "WHIP"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "HEAVY ___",
+                "members": [
+                    "CREAM",
+                    "HITTER",
+                    "METAL",
+                    "WATER"
+                ]
+            }
+        ]
     }
 ]
