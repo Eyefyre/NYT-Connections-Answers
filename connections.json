@@ -58740,5 +58740,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1278,
+        "date": "2026-12-16",
+        "answers": [
+            {
+                "level": -1,
+                "group": "GROUP",
+                "members": [
+                    "BAND",
+                    "PARTY",
+                    "SQUAD",
+                    "TEAM"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "MAGAZINES",
+                "members": [
+                    "ESQUIRE",
+                    "TIME",
+                    "VARIETY",
+                    "WIRED"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "SUPER MARIO ___ GAMES",
+                "members": [
+                    "BROS.",
+                    "GALAXY",
+                    "KART",
+                    "WORLD"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "HOMOPHONES OF WORDS MEANING \"DIMINISHES\"",
+                "members": [
+                    "LESSONS",
+                    "RESEEDS",
+                    "TAPIRS",
+                    "WAYNE'S"
+                ]
+            }
+        ]
     }
 ]
