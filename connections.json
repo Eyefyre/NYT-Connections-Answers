@@ -58786,5 +58786,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1279,
+        "date": "2026-12-17",
+        "answers": [
+            {
+                "level": -1,
+                "group": "FAIL TO INCLUDE",
+                "members": [
+                    "MISS",
+                    "OMIT",
+                    "OVERLOOK",
+                    "SKIP"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "THINGS THAT MAKE A CLACKING SOUND",
+                "members": [
+                    "KNITTING NEEDLES",
+                    "MAHJONG TILES",
+                    "TAP SHOES",
+                    "TYPEWRITER"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "THINGS YOU SAY WHEN YOU DO THE SAME THING AS SOMEONE ELSE",
+                "members": [
+                    "GREAT MINDS",
+                    "JINX",
+                    "SAME",
+                    "TWINS"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "ENDING IN LIQUORS",
+                "members": [
+                    "FRYE",
+                    "HOPSCOTCH",
+                    "REDRUM",
+                    "VIRGIN"
+                ]
+            }
+        ]
     }
 ]
