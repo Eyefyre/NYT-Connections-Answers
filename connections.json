@@ -58832,5 +58832,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1280,
+        "date": "2026-12-18",
+        "answers": [
+            {
+                "level": -1,
+                "group": "RELATING TO SOUND",
+                "members": [
+                    "ACOUSTIC",
+                    "AUDIO",
+                    "PHONIC",
+                    "SONIC"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "GYMNASTICS APPARATUS",
+                "members": [
+                    "BARS",
+                    "BEAM",
+                    "HORSE",
+                    "RINGS"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "PARTS OF A TAILCOAT",
+                "members": [
+                    "COLLAR",
+                    "CUFFS",
+                    "LAPELS",
+                    "TAILS"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "BRASS ___",
+                "members": [
+                    "BAND",
+                    "KNUCKLES",
+                    "MONKEY",
+                    "TACKS"
+                ]
+            }
+        ]
     }
 ]
