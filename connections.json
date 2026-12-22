@@ -59016,5 +59016,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1284,
+        "date": "2026-12-22",
+        "answers": [
+            {
+                "level": -1,
+                "group": "DEAL WITH",
+                "members": [
+                    "ADDRESS",
+                    "FIELD",
+                    "HANDLE",
+                    "TACKLE"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "BOXING PUNCHES",
+                "members": [
+                    "CROSS",
+                    "HOOK",
+                    "JAB",
+                    "UPPERCUT"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "INTERFACE CONTROLS",
+                "members": [
+                    "BUTTON",
+                    "KNOB",
+                    "SLIDER",
+                    "SWITCH"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "___SHOT",
+                "members": [
+                    "HOT",
+                    "MOON",
+                    "RIM",
+                    "SNAP"
+                ]
+            }
+        ]
     }
 ]
