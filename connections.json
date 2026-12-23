@@ -59062,5 +59062,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1285,
+        "date": "2026-12-23",
+        "answers": [
+            {
+                "level": -1,
+                "group": "PIECE OF MUSIC",
+                "members": [
+                    "CUT",
+                    "NUMBER",
+                    "SONG",
+                    "TRACK"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "ASIAN CURRENCIES",
+                "members": [
+                    "DONG",
+                    "WON",
+                    "YEN",
+                    "YUAN"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "RECURRING HARRISON FORD CHARACTERS, FAMILIARLY",
+                "members": [
+                    "HAN",
+                    "INDIANA",
+                    "JACK",
+                    "RICK"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "STARTS OF CITRUS FRUITS",
+                "members": [
+                    "CLEMENT",
+                    "GRAPE",
+                    "ORANG",
+                    "TANG"
+                ]
+            }
+        ]
     }
 ]
