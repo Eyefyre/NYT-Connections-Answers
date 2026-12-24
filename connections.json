@@ -59108,5 +59108,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1286,
+        "date": "2026-12-24",
+        "answers": [
+            {
+                "level": -1,
+                "group": "STRETCH OF TIME",
+                "members": [
+                    "CHAPTER",
+                    "PERIOD",
+                    "PHASE",
+                    "STAGE"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "THINGS CALCULATED IN GEOMETRY",
+                "members": [
+                    "ANGLE",
+                    "AREA",
+                    "LENGTH",
+                    "VOLUME"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "BREADMAKING VERBS",
+                "members": [
+                    "BAKE",
+                    "KNEAD",
+                    "PROOF",
+                    "SCORE"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "ENDING IN SYNONYMS FOR \"PRUDENT\"",
+                "members": [
+                    "CLOCKWISE",
+                    "INSPIRATIONAL",
+                    "MASSAGE",
+                    "ULTRASOUND"
+                ]
+            }
+        ]
     }
 ]
