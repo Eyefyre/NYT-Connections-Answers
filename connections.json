@@ -59200,5 +59200,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1288,
+        "date": "2026-12-26",
+        "answers": [
+            {
+                "level": -1,
+                "group": "NEGATIVE PREFIXES",
+                "members": [
+                    "ANTI",
+                    "DIS",
+                    "NON",
+                    "UN"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "MOVE UP AND DOWN",
+                "members": [
+                    "BOB",
+                    "BOP",
+                    "BOUNCE",
+                    "NOD"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "KINDS OF JEANS",
+                "members": [
+                    "BLUE",
+                    "BOYFRIEND",
+                    "MOM",
+                    "SKINNY"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "UNIT OF A POTATO-BASED SNACK",
+                "members": [
+                    "CHIP",
+                    "FRY",
+                    "SKIN",
+                    "TOT"
+                ]
+            }
+        ]
     }
 ]
