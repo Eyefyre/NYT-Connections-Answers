@@ -59246,5 +59246,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1289,
+        "date": "2026-12-27",
+        "answers": [
+            {
+                "level": -1,
+                "group": "TOUGH SITUATION",
+                "members": [
+                    "FIX",
+                    "JAM",
+                    "PICKLE",
+                    "SCRAPE"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "SEEN AROUND A FIREPLACE",
+                "members": [
+                    "GRATE",
+                    "LOG",
+                    "POKER",
+                    "SCREEN"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "THINGS A DJ MIGHT DO",
+                "members": [
+                    "LOOP",
+                    "MIX",
+                    "SAMPLE",
+                    "SCRATCH"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "ENDING IN BINDING MATERIALS",
+                "members": [
+                    "AMICABLE",
+                    "EUROPE",
+                    "HAYWIRE",
+                    "RECORD"
+                ]
+            }
+        ]
     }
 ]
