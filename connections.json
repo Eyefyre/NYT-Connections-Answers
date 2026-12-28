@@ -59292,5 +59292,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1290,
+        "date": "2026-12-28",
+        "answers": [
+            {
+                "level": -1,
+                "group": "SMALL BIT OF LIQUID",
+                "members": [
+                    "BEAD",
+                    "DROP",
+                    "GLOBULE",
+                    "TEAR"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "THINGS SUSPENDED OVERHEAD",
+                "members": [
+                    "CHANDELIER",
+                    "MISTLETOE",
+                    "MOBILE",
+                    "PI\u00d1ATA"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "STRUCTURAL SUPPORTS",
+                "members": [
+                    "BRACE",
+                    "POST",
+                    "STRUT",
+                    "STUD"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "EMBROIDERY SUPPLIES",
+                "members": [
+                    "FABRIC",
+                    "FLOSS",
+                    "HOOP",
+                    "NEEDLE"
+                ]
+            }
+        ]
     }
 ]
