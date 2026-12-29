@@ -59338,5 +59338,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1291,
+        "date": "2026-12-29",
+        "answers": [
+            {
+                "level": -1,
+                "group": "FRUITS",
+                "members": [
+                    "CHERRY",
+                    "GRAPE",
+                    "ORANGE",
+                    "PLUM"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "THINGS PASSED DOWN THROUGH GENERATIONS",
+                "members": [
+                    "GENE",
+                    "HEIRLOOM",
+                    "SURNAME",
+                    "TRADITION"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "BEST DIRECTOR WINNING MOVIES OF THE 2010S",
+                "members": [
+                    "BIRDMAN",
+                    "GRAVITY",
+                    "PARASITE",
+                    "ROMA"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "STARTING WITH COMPLAINING WORDS",
+                "members": [
+                    "BEEFSTEAK",
+                    "CARPET",
+                    "MOANA",
+                    "OBJECTIVITY"
+                ]
+            }
+        ]
     }
 ]
