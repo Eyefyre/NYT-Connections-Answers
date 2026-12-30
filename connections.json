@@ -59384,5 +59384,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1292,
+        "date": "2026-12-30",
+        "answers": [
+            {
+                "level": -1,
+                "group": "WITHOUT",
+                "members": [
+                    "LACKING",
+                    "MINUS",
+                    "OUT OF",
+                    "SANS"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "VERY FAST",
+                "members": [
+                    "FURIOUS",
+                    "LIGHTNING",
+                    "METEORIC",
+                    "SUPERSONIC"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "ISLE OF ___",
+                "members": [
+                    "DOGS",
+                    "MAN",
+                    "SKYE",
+                    "WIGHT"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "HOMOPHONES OF TERMS FOR FEMALE ANIMALS",
+                "members": [
+                    "DOUGH",
+                    "PHILLY",
+                    "TIGRIS",
+                    "YOU"
+                ]
+            }
+        ]
     }
 ]
