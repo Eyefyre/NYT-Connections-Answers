@@ -59430,5 +59430,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1293,
+        "date": "2026-12-31",
+        "answers": [
+            {
+                "level": -1,
+                "group": "TORUS-SHAPED FOOD",
+                "members": [
+                    "BAGEL",
+                    "CHEERIO",
+                    "DONUT",
+                    "ONION RING"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "HIT SONGS FROM 2003",
+                "members": [
+                    "CRAZY IN LOVE",
+                    "GET BUSY",
+                    "HEY YA",
+                    "MILKSHAKE"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "KINDS OF BLUE",
+                "members": [
+                    "MIDNIGHT",
+                    "POWDER",
+                    "ROBIN'S EGG",
+                    "ROYAL"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "STARTING WITH DANCE EVENTS",
+                "members": [
+                    "BALL DROP",
+                    "DISCO FRIES",
+                    "HOP TO IT",
+                    "RAVE REVIEW"
+                ]
+            }
+        ]
     }
 ]
