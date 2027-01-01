@@ -59476,5 +59476,51 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 1294,
+        "date": "2027-01-01",
+        "answers": [
+            {
+                "level": -1,
+                "group": "INVIGORATING ADJECTIVES",
+                "members": [
+                    "BRIGHT",
+                    "CLEAN",
+                    "CRISP",
+                    "FRESH"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "PARTS OF A MAP",
+                "members": [
+                    "COMPASS",
+                    "INSET",
+                    "LEGEND",
+                    "SCALE"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "BUTTONS ON A STOPWATCH",
+                "members": [
+                    "LAP",
+                    "RESET",
+                    "START",
+                    "STOP"
+                ]
+            },
+            {
+                "level": -1,
+                "group": "ANAGRAMS",
+                "members": [
+                    "LEAST",
+                    "SLATE",
+                    "STEAL",
+                    "TALES"
+                ]
+            }
+        ]
     }
 ]
